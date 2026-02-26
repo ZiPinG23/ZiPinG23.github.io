@@ -51,6 +51,9 @@ imaging:
   anchor: smart
   hint: picture
 timeout: 600000
+services:
+  googleAnalytics:
+    id: G-SWQKP4E9Q3
 taxonomies:
   author: authors
   tag: tags
