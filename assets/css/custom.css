@@ -1,0 +1,39 @@
+/* Force Education block above Experience block on the Experience page */
+#section-resume-experience .flex.flex-col.gap-16 > .w-full:first-child {
+  order: 2;
+}
+
+#section-resume-experience .flex.flex-col.gap-16 > .w-full:nth-child(2) {
+  order: 1;
+}
+
+/* Tighten spacing between the two blocks */
+#section-resume-experience .flex.flex-col.gap-16 {
+  gap: 1.5rem;
+}
+
+/* Highlight supervisor profile link under avatar */
+a[href*="jinhaiming"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.35rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 9999px;
+  border: 1px solid rgb(59 130 246 / 0.35);
+  background: rgb(59 130 246 / 0.12);
+  color: rgb(37 99 235) !important;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+a[href*="jinhaiming"]::before {
+  content: "↗";
+  font-size: 0.85em;
+}
+
+a[href*="jinhaiming"]:hover {
+  background: rgb(59 130 246 / 0.2);
+  border-color: rgb(37 99 235 / 0.55);
+  text-decoration: none;
+}

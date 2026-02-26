@@ -1,0 +1,127 @@
+schema: "hugoblox/author/v1"
+slug: "me"
+is_owner: true
+name:
+  display: "Ziping Shi"
+  given: "Ziping"
+  family: "Shi"
+  alternate: ""
+  pronunciation: ""
+postnominals: []
+status:
+  icon: "🎓"
+role: "Master's Student in Computer Science"
+bio: "I am a master's student majoring in Computer Science and Technology at Shanghai Jiao Tong University. My research interests focus on Large Language Models (LLM), Vision Language Models (VLM), Small Language Models (SLM), TinyML, Edge AI, and the intersection of IoT and LLM. I have experience in transformer-based audio detection systems, LLM-based game design, and language modeling from scratch.\n"
+affiliations:
+  - name: "Shanghai Jiao Tong University"
+    url: "https://www.sjtu.edu.cn/"
+  - name: "Supervisor: Haiming Jin"
+    url: "https://www.cs.sjtu.edu.cn/~jinhaiming/"
+links:
+  - icon: "at-symbol"
+    url: "mailto:ping23@sjtu.edu.cn"
+    label: "E-mail Me"
+  - icon: "brands/github"
+    url: "https://github.com/ZiPinG23"
+  - icon: "academicons/google-scholar"
+    url: "https://scholar.google.com/citations?user=_vt6AJ4AAAAJ&hl=zh-CN"
+interests:
+  - "Large Language Models (LLM)"
+  - "Vision Language Models (VLM)"
+  - "Small Language Models (SLM)"
+  - "TinyML"
+  - "Edge AI"
+  - "IoT & LLM"
+education:
+  - degree: "Master of Engineering in Computer Science and Technology"
+    institution: "Shanghai Jiao Tong University"
+    start: "2025-09-01"
+    end: "2028-03-31"
+    summary: "Currently pursuing master's degree in Computer Science and Technology.\n"
+  - degree: "Bachelor of Engineering in Computer Science and Technology"
+    institution: "University of Shanghai for Science and Technology"
+    start: "2021-09-01"
+    end: "2025-06-30"
+    summary: "GPA: 3.77/4.5, Rank: 13/96. CET-6: 562.\n"
+  - degree: "High School Diploma"
+    institution: "Qinhuangdao No.1 Middle School, Hebei Province"
+    start: "2018-09-01"
+    end: "2021-06-30"
+    summary: "Completed three years of high school education.\n"
+experience:
+  - role: "Language Modeling from Scratch"
+    org: "CS336 Course Project"
+    start: "2025-06-01"
+    end: "2025-09-30"
+    summary: "Implemented GPT-2 from scratch, including tokenizer, positional encoding, multi-head self-attention, FFN, LayerNorm, and complete training/inference pipeline. Gained hands-on experience in large model engineering and hyperparameter tuning.\n"
+  - role: "LLM-based Communication Game Design"
+    org: "Graduation Project"
+    start: "2024-12-01"
+    end: "2025-06-30"
+    summary: "Designed and implemented a multi-agent language game environment using LLM. Developed a murder mystery game with AI-Agent participation, featuring innovative message pool system, semantic similarity-based message retrieval, and parameter-free model optimization.\n"
+  - role: "Transformer-based Highway Anomaly Sound Detection"
+    org: "University Innovation Project"
+    start: "2023-03-01"
+    end: "2024-06-30"
+    summary: "Developed a complete highway anomaly sound detection system with lightweight model deployment on embedded devices. Responsible for audio data processing, model fine-tuning/optimization (pruning, distillation, quantization), and cloud platform visualization with Baidu Map API integration. Result: One invention patent, Excellent University Innovation Project Certificate.\n"
+skills:
+  - name: "Technical Skills"
+    items:
+      - label: "Python"
+        level: 5
+      - label: "Machine Learning"
+        level: 5
+      - label: "Deep Learning"
+        level: 5
+      - label: "Large Language Models"
+        level: 4
+      - label: "Transformer Models"
+        level: 4
+      - label: "Model Optimization"
+        level: 4
+  - name: "Research & Development"
+    items:
+      - label: "Audio Processing"
+        level: 4
+      - label: "Embedded AI"
+        level: 4
+      - label: "Game Design"
+        level: 4
+languages:
+  - name: "Chinese"
+    level: 5
+    label: "Native"
+  - name: "English"
+    level: 4
+    label: "Proficient (CET-6: 562)"
+awards:
+  - title: "蓝桥杯全国软件和信息技术专业人才大赛 JAVA 组全国二等奖"
+    awarder: "第十四届蓝桥杯大赛"
+    date: "2024-01-01"
+    summary: "同时获得上海市一等奖"
+    icon: "hero/trophy"
+  - title: "全国大学生数学竞赛一等奖"
+    awarder: "第十六届全国大学生数学竞赛"
+    date: "2024-01-01"
+    summary: ""
+    icon: "hero/trophy"
+  - title: "全国大学生数学竞赛二等奖"
+    awarder: "第十四届全国大学生数学竞赛"
+    date: "2023-01-01"
+    summary: ""
+    icon: "hero/trophy"
+  - title: "全国大学生市场调研与分析大赛上海市三等奖"
+    awarder: "第十四届全国大学生市场调研与分析大赛"
+    date: "2024-01-01"
+    summary: ""
+    icon: "hero/trophy"
+  - title: "国家励志奖学金"
+    awarder: "教育部"
+    date: "2023-01-01"
+    summary: "两次获得"
+    icon: "hero/trophy"
+  - title: "校级奖学金"
+    awarder: "University of Shanghai for Science and Technology"
+    date: "2023-01-01"
+    summary: "六次获得"
+    icon: "hero/trophy"
